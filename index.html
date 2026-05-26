@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ATX MedAuto | Custom Software & Websites for Elite Clinics</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#00419c",
+                        "on-surface": "#191c1e",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#add461",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-primary": "#ffffff",
+                        "secondary": "#735c00",
+                        "outline-variant": "#c3c6d5",
+                        "inverse-primary": "#b0c6ff",
+                        "surface-container-highest": "#e0e3e6",
+                        "on-tertiary-container": "#b4db68",
+                        "inverse-on-surface": "#eff1f4",
+                        "primary-container": "#0f52ba",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-container-high": "#e6e8eb",
+                        "tertiary-container": "#446000",
+                        "surface-tint": "#1d59c1",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f2f4f7",
+                        "surface": "#f7f9fc",
+                        "on-tertiary-fixed-variant": "#364e00",
+                        "primary-fixed": "#d9e2ff",
+                        "primary": "#003c90",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-variant": "#e0e3e6",
+                        "surface-container": "#eceef1",
+                        "on-secondary-container": "#745c00",
+                        "inverse-surface": "#2d3133",
+                        "secondary-fixed": "#ffe088",
+                        "outline": "#737784",
+                        "on-primary-fixed": "#001945",
+                        "tertiary-fixed": "#c8f17a",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#131f00",
+                        "secondary-container": "#fed65b",
+                        "tertiary": "#314700",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d8dadd",
+                        "background": "#f7f9fc",
+                        "on-primary-container": "#bcceff",
+                        "surface-bright": "#f7f9fc",
+                        "primary-fixed-dim": "#b0c6ff",
+                        "on-surface-variant": "#434653",
+                        "on-error": "#ffffff",
+                        "on-background": "#191c1e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "xl": "80px",
+                        "margin-desktop": "64px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at 70% 30%, #d9e2ff 0%, #f7f9fc 70%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md">
+    <!-- TopNavBar -->
+    <header class="fixed top-0 z-50 w-full bg-surface/80 backdrop-blur-md shadow-sm">
+        <nav
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-7xl mx-auto">
+            <div class="flex items-center gap-2">
+                <img src="atx-logo.svg" alt="ATX Logo" class="h-10 w-auto">
+            </div>
+            <button
+                onclick="document.getElementById('optin-form').scrollIntoView({behavior: 'smooth'});"
+                class="bg-primary-container text-white px-md py-2 rounded-lg font-label-md text-label-md scale-95 active:scale-90 transition-transform hover:bg-primary duration-200">
+                Get the Guide
+            </button>
+        </nav>
+    </header>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="hero-gradient min-h-[85vh] flex items-center px-margin-mobile md:px-margin-desktop py-xl">
+            <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+                <!-- Content Left -->
+                <div class="flex flex-col gap-md">
+                    <span
+                        class="inline-block py-1 px-3 bg-primary-fixed text-primary font-label-md text-label-md rounded-full w-fit uppercase tracking-wider">
+                        Bespoke HealthTech Engineering
+                    </span>
+                    <h1 class="hidden md:block font-display-lg text-display-lg text-on-surface leading-tight">
+                        Custom Software & High-Converting <span class="text-primary">Websites for Elite MedSpas.</span>
+                    </h1>
+                    <h1 class="md:hidden font-display-lg-mobile text-display-lg-mobile text-on-surface">
+                        Custom Software for <span class="text-primary">Elite MedSpas.</span>
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Stop forcing your clinic into off-the-shelf software. We engineer bespoke patient portals,
+                        automated intake flows, and premium websites that scale your revenue while ensuring HIPAA
+                        compliance.
+                    </p>
+                    <!-- Opt-in Form -->
+                    <div class="glass-card p-xl rounded-xl shadow-lg mt-md max-w-lg">
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-md text-center">Get Your Custom
+                            Blueprint</h3>
+                        <form id="optin-form" class="flex flex-col gap-md"
+                            onsubmit="event.preventDefault(); window.location.href='success.html';">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+                                <div class="flex flex-col gap-xs">
+                                    <label for="first-name"
+                                        class="font-label-md text-label-md text-on-surface-variant">First Name</label>
+                                    <input id="first-name" name="first-name" autocomplete="given-name"
+                                        class="w-full bg-white border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all hover:border-primary/50"
+                                        placeholder="Jane" required="" type="text" />
+                                </div>
+                                <div class="flex flex-col gap-xs">
+                                    <label for="clinic-name"
+                                        class="font-label-md text-label-md text-on-surface-variant">Clinic Name</label>
+                                    <input id="clinic-name" name="clinic-name" autocomplete="organization"
+                                        class="w-full bg-white border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all hover:border-primary/50"
+                                        placeholder="Serenity MedSpa" required="" type="text" />
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-xs">
+                                <label for="email" class="font-label-md text-label-md text-on-surface-variant">Work
+                                    Email</label>
+                                <input id="email" name="email" autocomplete="email"
+                                    class="w-full bg-white border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all hover:border-primary/50"
+                                    placeholder="jane@clinic.com" required="" type="email" />
+                            </div>
+                            <div class="flex flex-col gap-xs">
+                                <label for="project-type" class="font-label-md text-label-md text-on-surface-variant">What
+                                    are you looking to build?</label>
+                                <select id="project-type" name="project-type"
+                                    class="w-full bg-white border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all hover:border-primary/50">
+                                    <option value="patient-portal">Custom Patient Portal</option>
+                                    <option value="website">High-Converting Website</option>
+                                    <option value="automation">EMR Integration / Automation</option>
+                                    <option value="not-sure">Not Sure Yet</option>
+                                </select>
+                            </div>
+                            <button
+                                class="w-full bg-primary text-white py-4 rounded-xl font-headline-md text-headline-md shadow-md hover:bg-on-primary-fixed-variant hover:-translate-y-0.5 hover:shadow-lg transition-all active:scale-[0.98]"
+                                type="submit">
+                                Get My Custom Blueprint
+                            </button>
+                            <div class="flex items-center justify-center gap-xs mt-2 text-on-surface-variant opacity-80">
+                                <span class="material-symbols-outlined text-[18px]">lock</span>
+                                <span class="font-label-md text-label-md">100% Secure &amp; Private.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <!-- Image Right -->
+                <div class="relative hidden lg:block">
+                    <div
+                        class="absolute -z-10 w-full h-full bg-primary-fixed rounded-full blur-[100px] opacity-20 transform translate-x-12 translate-y-12">
+                    </div>
+                    <img alt="A high-end medical clinic reception desk featuring a modern tablet displaying a sleek digital patient intake form. The environment is serene and minimalist with light wood accents and marble surfaces, reflecting a premium medspa aesthetic. Soft, natural light fills the space, highlighting the technological efficiency and professional atmosphere of the facility."
+                        class="w-full h-auto drop-shadow-2xl rounded-2xl" src="app.png" />
+                </div>
+            </div>
+        </section>
+        <!-- Trust Section -->
+        <section class="bg-surface-container py-lg border-y border-outline-variant">
+            <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-md">
+                    <div class="flex items-center gap-md opacity-70">
+                        <span
+                            class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">Trusted
+                            By Leading US Clinics</span>
+                    </div>
+                    <div
+                        class="flex flex-wrap justify-center gap-xl items-center font-bold text-on-surface-variant opacity-60">
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined">verified_user</span>
+                            <span class="font-headline-md text-headline-md">HIPAA Compliant</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined">encrypted</span>
+                            <span class="font-headline-md text-headline-md">End-to-End Encryption</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined">apartment</span>
+                            <span class="font-headline-md text-headline-md">Built for US Clinics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Our Process Section -->
+        <section class="py-xl px-margin-mobile md:px-margin-desktop bg-surface">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-xl">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">How We Build Your Custom Solution
+                    </h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">A systematic approach
+                        to engineering growth for your MedSpa.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+                    <div class="flex flex-col gap-md p-lg bg-white rounded-xl shadow-sm border border-outline-variant">
+                        <div
+                            class="w-12 h-12 bg-primary-fixed text-primary rounded-full flex items-center justify-center font-bold text-headline-md">
+                            1</div>
+                        <h3 class="font-headline-md text-headline-md">Discovery & Strategy</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">We audit your current EMR, patient
+                            flow, and bottlenecks to design a tailored blueprint that solves your clinic's unique
+                            challenges.</p>
+                    </div>
+                    <div class="flex flex-col gap-md p-lg bg-white rounded-xl shadow-sm border border-outline-variant">
+                        <div
+                            class="w-12 h-12 bg-primary-fixed text-primary rounded-full flex items-center justify-center font-bold text-headline-md">
+                            2</div>
+                        <h3 class="font-headline-md text-headline-md">HIPAA Engineering</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Our US-based team develops secure,
+                            proprietary software and beautiful web interfaces you actually own. No monthly SaaS seat
+                            fees.</p>
+                    </div>
+                    <div class="flex flex-col gap-md p-lg bg-white rounded-xl shadow-sm border border-outline-variant">
+                        <div
+                            class="w-12 h-12 bg-primary-fixed text-primary rounded-full flex items-center justify-center font-bold text-headline-md">
+                            3</div>
+                        <h3 class="font-headline-md text-headline-md">Deployment & Training</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Seamless rollout with zero
+                            downtime, complete with staff training and ongoing technical support to ensure long-term
+                            success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portfolio Section -->
+        <section class="py-xl px-margin-mobile md:px-margin-desktop bg-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-xl">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Recent Custom Builds</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Bespoke solutions delivered for elite
+                        American clinics.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+                    <div class="group cursor-pointer">
+                        <div
+                            class="overflow-hidden rounded-2xl mb-md shadow-md border border-outline-variant aspect-video relative">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtKUjUmgaFLW8_L1dcfsOkxmhMVYNs12y4w1HPEAApcx9HMvWFSKaMqYLvLJjhkbffQIzTWwOa5QkxB_f-mBYGdTt934hyyJOccwhrtmLOqXGdhb_pd2Ga_wKyZ-1pL8S4nluFBNHrE17XGXOHTrZ1u--XpbagL-r7KBPzyrfPAY_59NXZNaUdlUjoOAa3DG8PbJG6Dd38EuKUqIWkBZ4Q6Sq4oIAkE3xsOfQ-HNqbRtlp40Qvz8gFqSrBhuBAyrd5ctG_vBic8sVh"
+                                alt="Luxury MedSpa Website Mockup">
+                            <div
+                                class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="bg-white text-primary px-6 py-2 rounded-full font-label-md shadow-lg">View
+                                    Website</span>
+                            </div>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-1">Elite Aesthetics Website</h3>
+                        <p class="font-body-sm text-body-sm text-on-surface-variant">High-converting luxury interface
+                            with custom lead routing.</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div
+                            class="overflow-hidden rounded-2xl mb-md shadow-md border border-outline-variant aspect-video relative">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUjthTDAlg9bwvI8uY2ZH57twW9a0zL8oZn7Fv2dhllIPJ5U7dL1sb-Y5MIQuk7c1NCsxIQ-A3amFyIqjtQ8FOZwNbpPcOVjyG4Tj4-wASUtsk_WZ4mL__VQ5dshKp7d-XA2wXxFFRqYvC7Ki4skohpPoPHCk4swueMiqf4F3YU8IMdAjQp___QwuMWIeCM6LIXmCKyuye83zh6NcpFJMUxPxLBv2YzEQRh312_lOovIjChE42Xq4b4rvhT-e-OTZnumDtI_WfPSa3"
+                                alt="Custom Patient Portal Mockup">
+                            <div
+                                class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="bg-white text-primary px-6 py-2 rounded-full font-label-md shadow-lg">View
+                                    Portal</span>
+                            </div>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-1">Zenith Health Portal</h3>
+                        <p class="font-body-sm text-body-sm text-on-surface-variant">Custom HIPAA intake engine with
+                            biometric authentication.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Social Proof Section -->
+        <section class="py-xl px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+            <div class="max-w-4xl mx-auto">
+                <div
+                    class="bg-white p-xl rounded-2xl shadow-sm border border-outline-variant flex flex-col items-center text-center">
+                    <div class="flex gap-1 mb-md">
+                        <span class="material-symbols-outlined text-[#FFD700]"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[#FFD700]"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[#FFD700]"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[#FFD700]"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[#FFD700]"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="font-headline-md text-headline-md text-on-surface italic mb-lg">
+                        "This guide completely changed how our MedSpa operates. We customized our portal and our front
+                        desk is finally chaos-free."
+                    </p>
+                    <div class="flex items-center gap-md">
+                        <div class="w-12 h-12 bg-surface-variant rounded-full overflow-hidden">
+                            <img src="https://i.pravatar.cc/150?u=sarah" alt="Sarah T.">
+                        </div>
+                        <div class="text-left">
+                            <div class="font-label-md text-label-md font-bold text-on-surface">Sarah T.</div>
+                            <div class="font-body-sm text-body-sm text-on-surface-variant">Clinic Director</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-inverse-surface text-inverse-on-surface py-lg border-t border-outline">
+        <div
+            class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md">
+            <p class="font-body-sm text-body-sm">© 2026 ATXSoft Systems. All rights reserved.</p>
+            <div class="flex gap-md font-label-md text-label-md">
+                <a href="#" class="hover:text-primary-fixed transition-colors">Privacy Policy</a>
+                <span class="text-outline">|</span>
+                <a href="#" class="hover:text-primary-fixed transition-colors">Terms of Service</a>
+                <span class="text-outline">|</span>
+                <a href="#" class="hover:text-primary-fixed transition-colors">HIPAA Statement</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Simple micro-interaction for button hover
+        const buttons = document.querySelectorAll('button');
+        buttons.forEach(btn => {
+            btn.addEventListener('mouseenter', () => {
+                btn.style.transition = 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+            });
+        });
+
+        // Sticky nav scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('header');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('shadow-sm');
+            } else {
+                nav.classList.add('shadow-sm');
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+
+</html>

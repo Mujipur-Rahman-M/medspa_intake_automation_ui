@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Success - ATX MedAuto Agency</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#00419c",
+                        "on-surface": "#191c1e",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#add461",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-primary": "#ffffff",
+                        "secondary": "#735c00",
+                        "outline-variant": "#c3c6d5",
+                        "inverse-primary": "#b0c6ff",
+                        "surface-container-highest": "#e0e3e6",
+                        "on-tertiary-container": "#b4db68",
+                        "inverse-on-surface": "#eff1f4",
+                        "primary-container": "#0f52ba",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-container-high": "#e6e8eb",
+                        "tertiary-container": "#446000",
+                        "surface-tint": "#1d59c1",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f7f9fc",
+                        "on-tertiary-fixed-variant": "#364e00",
+                        "primary-fixed": "#d9e2ff",
+                        "primary": "#003c90",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-variant": "#e0e3e6",
+                        "surface-container": "#eceef1",
+                        "on-secondary-container": "#745c00",
+                        "inverse-surface": "#2d3133",
+                        "secondary-fixed": "#ffe088",
+                        "outline": "#737784",
+                        "on-primary-fixed": "#001945",
+                        "tertiary-fixed": "#c8f17a",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#131f00",
+                        "secondary-container": "#fed65b",
+                        "tertiary": "#314700",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d8dadd",
+                        "background": "#f7f9fc",
+                        "on-primary-container": "#bcceff",
+                        "surface-bright": "#f7f9fc",
+                        "primary-fixed-dim": "#b0c6ff",
+                        "on-surface-variant": "#434653",
+                        "on-error": "#ffffff",
+                        "on-background": "#191c1e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "xl": "80px",
+                        "margin-desktop": "64px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+    <!-- TopNavBar (Shared Component) -->
+    <header class="bg-surface sticky top-0 z-50 shadow-sm transition-all duration-300">
+        <div
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-7xl mx-auto">
+            <div class="flex items-center gap-2">
+                <img src="atx-logo.svg" alt="ATX Logo" class="h-10 w-auto">
+            </div>
+            <button
+                onclick="window.location.href='index.html#optin-form';"
+                class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md scale-95 active:scale-90 transition-transform shadow-sm">
+                Get the Guide
+            </button>
+        </div>
+    </header>
+    <main class="relative min-h-screen flex flex-col items-center">
+        <!-- Success Hero Section -->
+        <section class="w-full pt-xl pb-lg px-margin-mobile md:px-margin-desktop max-w-5xl mx-auto text-center">
+            <div
+                class="mb-sm inline-flex items-center justify-center p-3 bg-tertiary-fixed rounded-full animate-bounce">
+                <span class="material-symbols-outlined text-tertiary text-4xl"
+                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            </div>
+            <p class="font-headline-md text-headline-md text-tertiary-container mb-xs">
+                Success! Your guide is on its way to your inbox.
+            </p>
+            <h1
+                class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-md tracking-tight">
+                Ready to modernize your clinic?
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-lg leading-relaxed">
+                Don't let off-the-shelf software limit your growth. Book a free discovery call to discuss a custom,
+                HIPAA-compliant patient portal perfectly tailored to your unique workflow.
+            </p>
+            <!-- Founder Video Section -->
+            <div class="max-w-4xl mx-auto mb-xl">
+                <div
+                    class="aspect-video bg-inverse-surface rounded-2xl flex items-center justify-center relative overflow-hidden group/video cursor-pointer border border-outline-variant shadow-lg">
+                    <div class="absolute inset-0 bg-black/20 group-hover/video:bg-black/10 transition-colors"></div>
+                    <div
+                        class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white shadow-xl transform group-hover/video:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-4xl"
+                            style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                    </div>
+                </div>
+                <p class="mt-md font-body-md text-body-md text-on-surface-variant italic">
+                    Watch this 2-minute video on how a custom portal can scale your clinic.
+                </p>
+            </div>
+            <!-- Booking Widget Placeholder (The Centerpiece) -->
+            <div class="relative w-full max-w-4xl mx-auto mb-lg group">
+                <!-- Decorative background elements -->
+                <div
+                    class="absolute -inset-4 bg-primary-fixed opacity-10 rounded-xl blur-2xl group-hover:opacity-20 transition-opacity duration-500">
+                </div>
+                <div
+                    class="relative bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden min-h-[500px] border border-outline-variant">
+                    <!-- Fake Calendly Shell -->
+                    <div class="flex flex-col md:flex-row h-full">
+                        <div class="md:w-1/3 bg-surface p-md text-left border-r border-outline-variant">
+                            <div class="mb-lg">
+                                <div class="w-12 h-12 rounded-full bg-primary-container mb-sm overflow-hidden">
+                                    <img class="w-full h-full object-cover"
+                                        data-alt="A professional female doctor in her late 40s wearing a clean white lab coat and a stethoscope, smiling warmly against a blurred medical clinic background. The lighting is bright and ethereal, emphasizing a high-end medspa aesthetic with soft pastel tones. The overall atmosphere is authoritative yet welcoming and trustworthy."
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhUxks7QGbFFfbPUFBi-oOpmWzkXTCQT7GqAkauTePsFaG1S-PCu2qByX-d0titqBGuBOjqfUS1Z537dTYQMI8Ss0eC1MpM5pAch4gbYQtEU-KNBeOQAuUTJbYCX2q3dX-AkiDKy-9FaumkldPpA5xq2d-knt5AVwvSVz3k2BgW9dOXjR666VHJajRn942on2sPvs5ISuJ9B9zwcEQC3WY9YjYISj5vbF29XWX2wl5m8elXo-fCWDkn5SOgQBvKoalLbH1TmRuHbaj" />
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-on-surface">Dr. Elena Rodriguez</h3>
+                                <p class="font-body-sm text-body-sm text-on-surface-variant">Medical Systems Architect
+                                </p>
+                            </div>
+                            <div class="space-y-sm">
+                                <div class="flex items-center gap-xs text-on-surface-variant">
+                                    <span class="material-symbols-outlined text-sm">schedule</span>
+                                    <span class="font-label-md text-label-md">30 Min Discovery Call</span>
+                                </div>
+                                <div class="flex items-center gap-xs text-on-surface-variant">
+                                    <span class="material-symbols-outlined text-sm">videocam</span>
+                                    <span class="font-label-md text-label-md">Zoom Video Call</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="booking-container" class="md:w-2/3 p-md flex flex-col items-center justify-center bg-white transition-all duration-500">
+                            <div id="selection-view" class="text-center">
+                                <span class="material-symbols-outlined text-primary text-5xl mb-sm"
+                                    style="font-variation-settings: 'wght' 200;">calendar_today</span>
+                                <p class="font-headline-md text-headline-md text-on-surface mb-md">Select Date &amp;
+                                    Time</p>
+                                <div id="calendar-grid" class="grid grid-cols-7 gap-xs mb-md max-w-xs mx-auto">
+                                    <!-- Calendar days visual fluff -->
+                                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant text-outline text-[10px]">M</div>
+                                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant text-outline text-[10px]">T</div>
+                                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant text-outline text-[10px]">W</div>
+                                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant text-outline text-[10px]">T</div>
+                                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant text-outline text-[10px]">F</div>
+                                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant text-outline text-[10px]">S</div>
+                                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-variant text-outline text-[10px]">S</div>
+                                    
+                                    <div class="w-8 h-8 text-[12px] opacity-20">28</div>
+                                    <div class="w-8 h-8 text-[12px] opacity-20">29</div>
+                                    <div class="w-8 h-8 text-[12px] opacity-20">30</div>
+                                    
+                                    <div class="calendar-day w-8 h-8 text-[12px] hover:bg-primary-fixed transition-colors rounded-full flex items-center justify-center cursor-pointer font-bold" onclick="selectDate(this)">1</div>
+                                    <div class="calendar-day w-8 h-8 text-[12px] hover:bg-primary-fixed transition-colors rounded-full flex items-center justify-center cursor-pointer" onclick="selectDate(this)">2</div>
+                                    <div class="calendar-day w-8 h-8 text-[12px] hover:bg-primary-fixed transition-colors rounded-full flex items-center justify-center cursor-pointer" onclick="selectDate(this)">3</div>
+                                    <div class="calendar-day w-8 h-8 text-[12px] hover:bg-primary-fixed transition-colors rounded-full flex items-center justify-center cursor-pointer" onclick="selectDate(this)">4</div>
+                                    <div class="calendar-day w-8 h-8 text-[12px] hover:bg-primary-fixed transition-colors rounded-full flex items-center justify-center cursor-pointer" onclick="selectDate(this)">5</div>
+                                    <div class="calendar-day w-8 h-8 text-[12px] hover:bg-primary-fixed transition-colors rounded-full flex items-center justify-center cursor-pointer" onclick="selectDate(this)">6</div>
+                                    <div class="calendar-day w-8 h-8 text-[12px] hover:bg-primary-fixed transition-colors rounded-full flex items-center justify-center cursor-pointer" onclick="selectDate(this)">7</div>
+                                </div>
+                                <button
+                                    id="book-btn"
+                                    disabled
+                                    onclick="confirmBooking()"
+                                    class="bg-outline text-white font-label-md text-label-md px-xl py-3 rounded-full transition-all cursor-not-allowed opacity-50">
+                                    Select a Date to Continue
+                                </button>
+                            </div>
+                            <!-- Success View (Hidden by default) -->
+                            <div id="success-view" class="hidden text-center animate-in fade-in zoom-in duration-500">
+                                <div class="w-20 h-20 bg-tertiary-fixed rounded-full flex items-center justify-center mx-auto mb-md">
+                                    <span class="material-symbols-outlined text-tertiary text-4xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Booking Confirmed!</h3>
+                                <p class="font-body-md text-body-md text-on-surface-variant mb-lg">A calendar invite has been sent to your inbox.</p>
+                                <button
+                                    onclick="resetBooking()"
+                                    class="text-primary font-label-md text-label-md hover:underline">
+                                    Reschedule or book another call
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Alternative Trust Signals Section -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-md mt-xl">
+                <div class="p-md bg-surface-container rounded-xl border border-outline-variant text-left">
+                    <span class="material-symbols-outlined text-primary mb-sm">security</span>
+                    <h4 class="font-headline-md text-[18px] text-on-surface mb-xs">Enterprise Security</h4>
+                    <p class="font-body-sm text-body-sm text-on-surface-variant">Built with HIPAA compliance as the
+                        baseline, not an afterthought.</p>
+                </div>
+                <div class="p-md bg-surface-container rounded-xl border border-outline-variant text-left">
+                    <span class="material-symbols-outlined text-primary mb-sm">architecture</span>
+                    <h4 class="font-headline-md text-[18px] text-on-surface mb-xs">Custom Workflows</h4>
+                    <p class="font-body-sm text-body-sm text-on-surface-variant">Mirror your clinic’s unique patient
+                        journey with bespoke UI/UX.</p>
+                </div>
+                <div class="p-md bg-surface-container rounded-xl border border-outline-variant text-left">
+                    <span class="material-symbols-outlined text-primary mb-sm">insights</span>
+                    <h4 class="font-headline-md text-[18px] text-on-surface mb-xs">Actionable Data</h4>
+                    <p class="font-body-sm text-body-sm text-on-surface-variant">Real-time reporting on patient intake,
+                        churn, and spa revenue.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Upsell Context Section -->
+        <section class="w-full bg-primary-container py-xl">
+            <div
+                class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row items-center gap-xl">
+                <div class="md:w-1/2">
+                    <h2 class="font-headline-lg text-headline-lg text-on-primary-container mb-md">Why custom software?
+                    </h2>
+                    <ul class="space-y-md">
+                        <li class="flex items-start gap-sm">
+                            <span
+                                class="material-symbols-outlined text-on-primary-container bg-primary p-1 rounded-full text-sm">done</span>
+                            <span class="text-on-primary-container font-body-lg text-body-lg">Eliminate monthly SaaS
+                                fees per user/patient.</span>
+                        </li>
+                        <li class="flex items-start gap-sm">
+                            <span
+                                class="material-symbols-outlined text-on-primary-container bg-primary p-1 rounded-full text-sm">done</span>
+                            <span class="text-on-primary-container font-body-lg text-body-lg">Own your code and your
+                                database entirely.</span>
+                        </li>
+                        <li class="flex items-start gap-sm">
+                            <span
+                                class="material-symbols-outlined text-on-primary-container bg-primary p-1 rounded-full text-sm">done</span>
+                            <span class="text-on-primary-container font-body-lg text-body-lg">Seamless integration with
+                                existing medical hardware.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 relative h-80 w-full overflow-hidden rounded-xl shadow-2xl">
+                    <img class="absolute inset-0 w-full h-full object-cover"
+                        data-alt="A high-definition image of a sleek, modern medical workstation in a bright, minimalist office. A large monitor displays a professional, deep blue dashboard with intricate patient data charts and medical imaging. Soft daylight streams through large windows, and a small, vibrant green plant sits nearby, creating a sense of professional serenity and high-tech precision."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT5KgylOq7MYB2mrhpfoUar6VEXy_OtWNkFbrjhipP0HX9TyGliLtXW81niJisFQ5c_0mgutoL601EtfHLaZkEA2aAigvLNnde5whP2MnVhRdYHneW6GODo3VQq7cJBZ43AVj1O6SyJBgKztQMDBAfXb2M0dOm3sw0Tqn_f17-46mZcRRXjzM7mQW3wYwJvS3PidQaUyjV67TJOx_Fndra3B1-pt0cvEKxrV4YhJVZ__sJpKSZawzkgL6vu-_JyumfcMW7j1cYL9bb" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary-container/80 to-transparent"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer (Shared Component) -->
+    <footer class="bg-inverse-surface text-inverse-on-surface py-lg border-t border-outline">
+        <div
+            class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md">
+            <p class="font-body-sm text-body-sm">© 2026 ATXSoft Systems. All rights reserved.</p>
+            <div class="flex gap-md font-label-md text-label-md">
+                <a href="#" class="hover:text-primary-fixed transition-colors">Privacy Policy</a>
+                <span class="text-outline">|</span>
+                <a href="#" class="hover:text-primary-fixed transition-colors">Terms of Service</a>
+                <span class="text-outline">|</span>
+                <a href="#" class="hover:text-primary-fixed transition-colors">HIPAA Statement</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Simple entrance animation for the hero content
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroElements = document.querySelectorAll('h1, p, .group, .aspect-video');
+            heroElements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = `all 0.6s cubic-bezier(0.16, 1, 0.3, 1) ${index * 0.15}s`;
+
+                setTimeout(() => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, 100);
+            });
+        });
+
+        // Booking Widget Logic
+        function selectDate(element) {
+            console.log("Date selected:", element.innerText);
+            // Reset all days
+            document.querySelectorAll('.calendar-day').forEach(day => {
+                day.classList.remove('bg-primary', 'text-on-primary', 'font-bold');
+                day.classList.add('hover:bg-primary-fixed');
+            });
+
+            // Highlight selected day
+            element.classList.add('bg-primary', 'text-on-primary', 'font-bold');
+            element.classList.remove('hover:bg-primary-fixed');
+
+            // Enable button
+            const btn = document.getElementById('book-btn');
+            if (btn) {
+                btn.disabled = false;
+                btn.classList.remove('bg-outline', 'cursor-not-allowed', 'opacity-50');
+                btn.classList.add('bg-primary', 'hover:shadow-lg', 'hover:bg-primary-container', 'cursor-pointer');
+                btn.innerText = 'Confirm Discovery Call';
+            }
+        }
+
+        function confirmBooking() {
+            console.log("Booking confirmed");
+            const selectionView = document.getElementById('selection-view');
+            const successView = document.getElementById('success-view');
+
+            if (selectionView && successView) {
+                selectionView.classList.add('hidden');
+                successView.classList.remove('hidden');
+            }
+        }
+
+        function resetBooking() {
+            console.log("Booking reset");
+            const selectionView = document.getElementById('selection-view');
+            const successView = document.getElementById('success-view');
+            const btn = document.getElementById('book-btn');
+
+            // Reset views
+            if (successView && selectionView) {
+                successView.classList.add('hidden');
+                selectionView.classList.remove('hidden');
+            }
+
+            // Reset selection
+            document.querySelectorAll('.calendar-day').forEach(day => {
+                day.classList.remove('bg-primary', 'text-on-primary', 'font-bold');
+                day.classList.add('hover:bg-primary-fixed');
+            });
+
+            // Reset button
+            if (btn) {
+                btn.disabled = true;
+                btn.classList.add('bg-outline', 'cursor-not-allowed', 'opacity-50');
+                btn.classList.remove('bg-primary', 'hover:shadow-lg', 'hover:bg-primary-container', 'cursor-pointer');
+                btn.innerText = 'Select a Date to Continue';
+            }
+        }
+
+        // Hover effect for the booking card
+        const bookingCard = document.querySelector('.group');
+        if (bookingCard) {
+            bookingCard.addEventListener('mousemove', (e) => {
+                const rect = bookingCard.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const xc = rect.width / 2;
+                const yc = rect.height / 2;
+                const dx = x - xc;
+                const dy = y - yc;
+                bookingCard.style.transform = `perspective(1000px) rotateY(${dx / 40}deg) rotateX(${-dy / 40}deg)`;
+            });
+            bookingCard.addEventListener('mouseleave', () => {
+                bookingCard.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
+                bookingCard.style.transition = 'transform 0.5s ease';
+            });
+            bookingCard.addEventListener('mouseenter', () => {
+                bookingCard.style.transition = 'none';
+            });
+        }
+    </script></body>
+
+</html>
